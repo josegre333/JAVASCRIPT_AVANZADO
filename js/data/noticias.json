@@ -1,0 +1,16 @@
+{
+    "noticias": [
+        {
+            "titulo": "Nuevas Instalaciones",
+            "descripcion": "Tenemos nuevos centros deportivos en Madrid y Barcelona."
+        },
+        {
+            "titulo": "Oferta de Verano",
+            "descripcion": "Si te inscribes ahora mismo, te daremos un 50% de descuento."
+        },
+        {
+            "titulo": "Disciplinas Disponibles",
+            "descripcion": "Fútbol, Vóley, Vóley Playa, Béisbol, Natación, Baloncesto, Tenis, Ping Pong, Ajedrez."
+        }
+    ]
+}

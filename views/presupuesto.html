@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto - DEPORTES UNIDOS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="../images/logo.png" class="logo-img" alt=" Deportes Unidos">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../views/galeria.html">Galería</a></li>
+                <li><a href="../views/presupuesto.html" class="active">Presupuesto</a></li>
+                <li><a href="../views/conctato.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="formulario-presupuesto">
+        <h2>Calcular Presupuesto</h2>
+        <form id="formPresupuesto">
+
+            <fieldset>
+                <legend>Datos de Contacto</legend>
+                <label for="nombre">Nombre:
+                    <input type="text" id="nombre" name="nombre" maxlength="15" required>
+                </label>
+                <label for="apellidos">Apellidos:
+                    <input type="text" id="apellidos" name="apellidos" maxlength="40" required>
+                </label>
+                <label for="telefono">Teléfono:
+                    <input type="tel" id="telefono" name="telefono" maxlength="9" pattern="[0-9]{9}" required>
+                </label>
+                <label for="email">Email:
+                    <input type="email" id="email" name="email" required>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Presupuesto</legend>
+                <label for="producto">Producto:
+                    <select id="producto" name="producto">
+                        <option value="100">Producto 1 - $100</option>
+                        <option value="200">Producto 2 - $200</option>
+                        <option value="300">Producto 3 - $300</option>
+                    </select>
+                </label>
+                <label for="plazo">Plazo (meses):
+                    <input type="number" id="plazo" name="plazo" min="1" max="12" value="1">
+                </label>
+                <div>
+                    Extras:<br>
+                    <label><input type="checkbox" class="extra" value="20"> Extra 1 ($20)</label>
+                    <label><input type="checkbox" class="extra" value="50"> Extra 2 ($50)</label>
+                </div>
+                <p><strong>Presupuesto final:</strong> $<span id="total">0</span></p>
+            </fieldset>
+
+            <label>
+                <input type="checkbox" id="aceptar" required> Acepto las condiciones
+            </label>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Reset</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 DEPORTES UNIDOS</p>
+
+
+        <div class="redes">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook
+                <img src="../images/face.png" alt="Logo de Facebook" class="logo">
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <img src="../images/Insta.jpg" alt="Logo de Instagram" class="logo"> Instagram
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                <img src="../images/twitter.jpeg" alt="Logo de Twitter" class="logo"> Twitter
+        </div>
+
+        <div class="aviso-legal">
+            <div class="tooltip">Aviso Legal
+                <div class="tooltiptext">
+                    Toda la información de este sitio web es propiedad de DEPORTES UNIDOS y se proporciona únicamente
+                    con fines informativos. Queda prohibida su reproducción total o parcial sin autorización expresa.
+                    El uso de este sitio implica la aceptación de nuestros términos y condiciones.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/presupuesto.js"></script>
+</body>
+
+</html>
